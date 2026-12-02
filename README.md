@@ -14,6 +14,11 @@ An interactive Power BI dashboard and analytical presentation examining academic
 
 ![Chat Bot View](chatbot.jpeg)
 
+## Local AI Assistant (Chatbot)
+- **Fully Local Architecture:** Runs locally to preserve data privacy without relying on external cloud services.
+- **Data Engine:** Built with **DuckDB** and **Pandas** for fast filtering, aggregation, and data exploration.
+- **LLM & Inference:** Powered by **Ollama** running the **Qwen** model locally to answer questions and summarize findings.
+
 ## Key Metrics Highlighted
 - **Total Students Analyzed:** 289,161
 - **At-Risk Rate:** 46.52%
@@ -25,7 +30,10 @@ An interactive Power BI dashboard and analytical presentation examining academic
 - Evaluated how **Study Hours Bands** (Low, Medium, High) relate to student at-risk rates.
 - Segmented student stress levels across **High (41.36%)**, **Medium (31.49%)**, and **Low (27.15%)**.
 - Compared at-risk rates by **Gender** (Female 50.74%, Male 49.26%) and **Age Groups** (15–18, 19–21, 22–25, 26+).
-- Included multi-view navigation (**Home**, **Dashboard**, **Light Mode**, **Chat Bot**, **Details**) along with dynamic filters for **Gender**, **Student Type**, and **Age Group**[cite: 4, 13].
+- Included multi-view navigation (**Home**, **Dashboard**, **Light Mode**, **Chat Bot**, **Details**) along with dynamic filters for **Gender**, **Student Type**, and **Age Group**[cite: 4].
+
+## Tools Used
+- Power BI, DuckDB, Pandas, Ollama (Qwen)
 
 ## Tools Used
 - Power BI# Student-Early-Stress-Detection
